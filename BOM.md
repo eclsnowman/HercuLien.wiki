@@ -1,5 +1,9 @@
-For a more detailed BOM with links to suppliers see the excel and pdf versions in the documentation
+For a more detailed BOM with links to suppliers see the excel and pdf versions in the documentation:
 
+Here: https://github.com/eclsnowman/HercuLien/blob/master/BOM/HercuLien_BOM.xls <br>
+Here: https://github.com/eclsnowman/HercuLien/blob/master/BOM/HercuLien_BOM.pdf <br>
+or <br>
+Here: https://docs.google.com/spreadsheets/d/1UEWwOJgVNXdmF9-z0C9Tyu0XlMB8aLYx9nLaF93IwOE/edit#gid=1419538733
 
 
 | ITEM NO. | QTY. | PART NUMBER | DESCRIPTION | Supplier 1: Links & Price ea. | Supplier 2: Links & Price ea. |
